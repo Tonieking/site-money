@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Site Money — payment certificates for small contractors</title>
+<meta name="description" content="For small contractors: track valuations, variations, retention and payments, and print a payment certificate a client will accept.">
+<meta name="theme-color" content="#1b2a3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a3a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23e0a83c' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top no-print">
+  <div class="bar">
+    <div class="logo" aria-hidden="true">S</div>
+    <div class="titles">
+      <h1>Site Money</h1>
+      <p id="subtitle">Payment certificates for small contractors</p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs no-print">
+  <button type="button" data-act="go" data-view="home" id="tabHome">Jobs</button>
+  <button type="button" data-act="go" data-view="settings" id="tabSettings">Settings</button>
+</nav>
+
+<main id="app"></main>
+
+<div id="print" class="print-sheet" aria-hidden="true"></div>
+
+<div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
